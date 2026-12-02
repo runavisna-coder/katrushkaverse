@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce9">
+  <title>KATRUSHKAVERSE — Катрушкин мир</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="На главную">
+      <span class="brand-mark">k.</span>
+      <span><b>KATRUSHKAVERSE</b><small>THE OFFICIAL UNOFFICIAL UNIVERSE</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span> BIRTHDAY EDITION <span class="meta-divider">✳</span> VOL. 25</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✳</span> A VERY IMPORTANT PLACE <span>✳</span></div>
+        <h1>Добро пожаловать<br>в <em>Катрушкаверс.</em></h1>
+        <p class="hero-lead">Целая вселенная, которая почему-то вращается вокруг одной Катрушки Ватрушки.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="exploreBtn">Исследовать мир <span>↗</span></button>
+          <span class="tiny-note">создано с любовью и лёгким безумием</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Декоративная иллюстрация">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="sunburst">✳</div>
+        <div class="planet planet-pink">25</div>
+        <div class="planet planet-yellow">♡</div>
+        <div class="planet planet-blue">✦</div>
+        <div class="hero-sticker sticker-top">100% КАТРУШКА</div>
+        <div class="hero-sticker sticker-bottom">НЕОБЫЧАЙНЫЙ ЭКЗЕМПЛЯР</div>
+        <div class="hero-star star-a">✦</div><div class="hero-star star-b">✳</div>
+      </div>
+      <div class="hero-bottomline"><span>EST. 2001 · AGE 25</span><span>SCROLL TO EXPLORE ↓</span><span>MADE FOR KATYA ♡</span></div>
+    </section>
+
+    <section class="world-section" id="world">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR VERY OWN LITTLE WORLD</div><h2>Карта <em>вселенной</em></h2></div>
+        <p>Выбирай локацию.<br>В каждой спрятано кое-что интересное.</p>
+      </div>
+      <div class="map-shell">
+        <div class="map-label label-north">KATRUSHKA ISLANDS <span>№ 025</span></div>
+        <div class="map-doodle doodle-flower">✿</div><div class="map-doodle doodle-spark">✧</div>
+        <div class="map-path"></div>
+        <div class="map-grid" id="locationGrid">
+          <button class="location-card profile" data-location="profile"><span class="loc-icon">♡</span><span class="loc-number">01 / PROFILE</span><b>Катрушкин дом</b><small>главное личное дело</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card hall" data-location="hall"><span class="loc-icon">🏆</span><span class="loc-number">02 / HALL OF FAME</span><b>Музей достижений</b><small>таланты и суперсилы</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card clay" data-location="clay"><span class="loc-icon">✿</span><span class="loc-number">03 / CLAY STUDIO</span><b>Глиняная мастерская</b><small>ручная работа, вау-эффект</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card cinema" data-location="cinema"><span class="loc-icon">🎬</span><span class="loc-number">04 / MULTIVERSE</span><b>Кинозал</b><small>фандомы и другие миры</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card pets" data-location="pets"><span class="loc-icon">🐾</span><span class="loc-number">05 / PET DEPT.</span><b>Звериное ведомство</b><small>Юстик & Полкаша</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card memories" data-location="memories"><span class="loc-icon">📷</span><span class="loc-number">06 / FRIENDSHIP</span><b>Улица воспоминаний</b><small>9–10 лет совместной истории</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card secrets" data-location="secrets"><span class="loc-icon">🔐</span><span class="loc-number">07 / SECRET ROOM</span><b>Комната сюрпризов</b><small>тут что-то скрывают</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card letter" data-location="letter"><span class="loc-icon">✉</span><span class="loc-number">08 / POST OFFICE</span><b>Почтовое отделение</b><small>одно важное письмо</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card nails" data-location="nails"><span class="loc-icon">💅</span><span class="loc-number">09 / NAIL LAB</span><b>Лаборатория ногтей</b><small>эстетическое превосходство</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card kitchen" data-location="kitchen"><span class="loc-icon">🍰</span><span class="loc-number">10 / KITCHEN</span><b>Кухня Ватрушки</b><small>вкусности и кулинария</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card ideas" data-location="ideas"><span class="loc-icon">📝</span><span class="loc-number">11 / IDEA CORNER</span><b>Блокнот идей</b><small>мысли, планы, озарения</small><span class="loc-arrow">↗</span></button>
+          <button class="location-card factory" data-location="factory"><span class="loc-icon">⚙</span><span class="loc-number">12 / IDEA FACTORY</span><b>Фабрика идей</b><small>из «а что если» в «готово»</small><span class="loc-arrow">↗</span></button>
+        </div>
+        <div class="map-footer"><span>✳ NO BORING PEOPLE ALLOWED</span><span>POPULATION: KATYA + HER CREW</span></div>
+      </div>
+    </section>
+
+    <section class="notice-strip">
+      <span class="notice-icon">!</span>
+      <p><b>Официальное предупреждение:</b> посещение Катрушкаверса может вызвать желание создать ещё одну фигурку, переделать маникюр или внезапно приготовить что-нибудь вкусное.</p>
+      <span class="notice-stamp">APPROVED<br>BY KATYA?</span>
+    </section>
+  </main>
+
+  <footer><span>KATRUSHKAVERSE © 2026</span><span>BUILT WITH ♡ FOR KATRUSHKA VATRUSHKA</span><button id="secretButton" aria-label="Секретная ватрушка">🥯</button></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+      <div class="modal-kicker" id="modalKicker">LOCATION 01</div>
+      <div class="modal-icon" id="modalIcon">♡</div>
+      <h2 id="modalTitle">Катрушкин дом</h2>
+      <p id="modalDescription"></p>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-bottom"><span>MORE MAGIC COMING SOON</span><span>✳ KATRUSHKAVERSE</span></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
